@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Canedo Fest Show 2026 | 37 Anos de Emancipação</title>
+    <!-- Google Fonts para tipografia moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <!-- Font Awesome 6 (gratuito) para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(145deg, #fef9e8 0%, #fff5e6 100%);
+            color: #2c1810;
+            scroll-behavior: smooth;
+        }
+
+        /* Paleta: tons terrosos, dourado e verde bandeira */
+        :root {
+            --gold: #c9a03d;
+            --gold-dark: #a47c2c;
+            --rustic-red: #b13e3e;
+            --earth: #5c3e2b;
+            --sand: #f7ede2;
+            --shadow: rgba(0, 0, 0, 0.08);
+        }
+
+        /* Container principal */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header / Hero */
+        .hero {
+            position: relative;
+            background: linear-gradient(135deg, #2d1b0e, #4a2c1a);
+            border-radius: 0 0 48px 48px;
+            margin-bottom: 3rem;
+            overflow: hidden;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.2);
+        }
+
+        .hero-overlay {
+            background: radial-gradient(circle at 20% 30%, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.65) 100%);
+            padding: 3rem 0 4rem 0;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: white;
+        }
+
+        .fest-logo {
+            font-size: 3.8rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            background: linear-gradient(135deg, #FFD966, #e6b422);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            font-weight: 500;
+            background: rgba(0,0,0,0.5);
+            display: inline-block;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
+            backdrop-filter: blur(4px);
+            margin-top: 0.8rem;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            margin: 1rem 0 0.5rem;
+            font-weight: 800;
+        }
+
+        .hero-dates {
+            font-size: 1.3rem;
+            font-weight: 500;
+            background: var(--gold);
+            display: inline-block;
+            padding: 0.4rem 1.8rem;
+            border-radius: 40px;
+            color: #2c1810;
+            margin: 1rem 0;
+        }
+
+        /* cards info */
+        .info-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1.8rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .info-card {
+            background: white;
+            border-radius: 36px;
+            padding: 1.2rem 2rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            box-shadow: 0 8px 20px var(--shadow);
+            transition: transform 0.2s ease;
+            border: 1px solid rgba(201,160,61,0.3);
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .info-card i {
+            font-size: 2.4rem;
+            color: var(--gold-dark);
+        }
+
+        .info-card span {
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .info-card p {
+            color: #5a4a3a;
+            font-weight: 500;
+        }
+
+        /* Seção de grade dos shows */
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            margin: 2.5rem 0 1rem;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--gold);
+            margin: 0.6rem auto 0;
+            border-radius: 4px;
+        }
+
+        .shows-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0 2rem;
+        }
+
+        .show-card {
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 12px 24px -12px rgba(0,0,0,0.1);
+            transition: all 0.25s;
+            border: 1px solid #f0e2d0;
+        }
+
+        .show-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 20px 30px -12px rgba(0,0,0,0.2);
+        }
+
+        .card-header {
+            background: #2f241b;
+            padding: 1rem;
+            text-align: center;
+            color: white;
+            font-weight: 800;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+        }
+
+        .card-body {
+            padding: 1.8rem 1rem 1.5rem;
+            text-align: center;
+        }
+
+        .artist-name {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #4a2c1a;
+            margin-bottom: 0.4rem;
+        }
+
+        .artist-desc {
+            font-size: 0.9rem;
+            color: #7e5e44;
+            font-weight: 500;
+        }
+
+        .date-badge {
+            background: #f1e3d4;
+            border-radius: 50px;
+            padding: 0.4rem 1.2rem;
+            display: inline-block;
+            font-weight: 700;
+            margin-top: 1rem;
+            color: var(--earth);
+        }
+
+        /* Rodeio banner */
+        .rodeio-banner {
+            background: linear-gradient(112deg, #2b4b2b, #1e3a1e);
+            border-radius: 48px;
+            margin: 3rem 0;
+            padding: 1.8rem 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+            color: white;
+        }
+
+        .rodeio-text h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .rodeio-text p {
+            font-size: 1rem;
+            opacity: 0.9;
+            max-width: 500px;
+        }
+
+        .rodeio-icon {
+            font-size: 3.5rem;
+        }
+
+        /* Countdown */
+        .countdown-section {
+            background: #fff3e4;
+            border-radius: 48px;
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0 3rem;
+            border: 1px solid #ffe1bf;
+        }
+
+        .countdown-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .countdown {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .countdown-item {
+            background: white;
+            border-radius: 32px;
+            padding: 0.8rem 1.3rem;
+            min-width: 100px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+        }
+
+        .countdown-number {
+            font-size: 2.6rem;
+            font-weight: 800;
+            line-height: 1;
+            color: #b13e3e;
+        }
+
+        .countdown-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        /* Local e botão */
+        .local-card {
+            background: white;
+            border-radius: 48px;
+            padding: 1.8rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        }
+
+        .local-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .local-info i {
+            font-size: 2.2rem;
+            color: var(--gold);
+        }
+
+        .btn-ticket {
+            background: var(--gold);
+            border: none;
+            padding: 0.9rem 2rem;
+            border-radius: 60px;
+            font-weight: 800;
+            color: #2c1810;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 1rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .btn-ticket:hover {
+            background: #e6b422;
+            transform: scale(1.02);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+
+        footer {
+            background: #2d1b0e;
+            margin-top: 3rem;
+            padding: 2rem;
+            text-align: center;
+            color: #e9dacb;
+            border-radius: 32px 32px 0 0;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 650px) {
+            .hero h1 { font-size: 1.8rem; }
+            .fest-logo { font-size: 2.5rem; }
+            .countdown-number { font-size: 1.8rem; }
+            .countdown-item { min-width: 70px; padding: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <div class="hero-overlay">
+        <div class="container hero-content">
+            <div class="fest-logo">
+                <i class="fas fa-hat-cowboy"></i> CANEDO FEST SHOW 2026
+            </div>
+            <div class="tagline">
+                <i class="fas fa-calendar-alt"></i> 28 a 31 de Maio
+            </div>
+            <h1>37 Anos de Emancipação</h1>
+            <div class="hero-dates">
+                <i class="fas fa-map-marker-alt"></i> Estação Cultura · Rodeio · Shows Nacionais
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <!-- Informações rápidas -->
+    <div class="info-grid">
+        <div class="info-card">
+            <i class="fas fa-tree"></i>
+            <div><span>Estação Cultura</span><p>Centro histórico | Estrutura completa</p></div>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-ticket-alt"></i>
+            <div><span>Ingressos em breve</span><p>Garanta seu lugar</p></div>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-music"></i>
+            <div><span>4 dias de festa</span><p>Rodeio profissional + shows</p></div>
+        </div>
+    </div>
+
+    <!-- Programação Musical -->
+    <h2 class="section-title"><i class="fas fa-microphone-alt"></i> Lineup Oficial</h2>
+    <div class="shows-grid" id="showsGrid">
+        <!-- Os dados serão preenchidos via JS, mas também estruturados para SEO -->
+    </div>
+
+    <!-- Destaque Rodeio -->
+    <div class="rodeio-banner">
+        <div class="rodeio-text">
+            <h3><i class="fas fa-horse-head"></i> Rodeio Profissional</h3>
+            <p>Três noites de montaria, touros e emoção. Uma tradição que celebra a força do interior com os melhores peões do circuito nacional.</p>
+            <p><strong>📍 Arenas montadas na Estação Cultura</strong> – entrada integrada ao evento.</p>
+        </div>
+        <div class="rodeio-icon">
+            <i class="fas fa-horse"></i>
+        </div>
+    </div>
+
+    <!-- Contagem Regressiva -->
+    <div class="countdown-section">
+        <div class="countdown-title"><i class="far fa-clock"></i> Contagem para o Canedo Fest 2026</div>
+        <div class="countdown" id="countdownTimer">
+            <div class="countdown-item"><div class="countdown-number" id="days">00</div><div class="countdown-label">Dias</div></div>
+            <div class="countdown-item"><div class="countdown-number" id="hours">00</div><div class="countdown-label">Horas</div></div>
+            <div class="countdown-item"><div class="countdown-number" id="minutes">00</div><div class="countdown-label">Minutos</div></div>
+            <div class="countdown-item"><div class="countdown-number" id="seconds">00</div><div class="countdown-label">Segundos</div></div>
+        </div>
+        <p style="margin-top: 1.2rem; font-weight: 500;">✨ A partir de 28 de maio, às 19h ✨</p>
+    </div>
+
+    <!-- Local e botão interativo -->
+    <div class="local-card">
+        <div class="local-info">
+            <i class="fas fa-location-dot fa-2x"></i>
+            <div>
+                <strong style="font-size: 1.2rem;">Estação Cultura</strong><br>
+                Praça da Estação, Centro - Canedo (GO) | Acesso pela Av. Ferroviária
+            </div>
+        </div>
+        <button class="btn-ticket" id="alertBtn"><i class="fas fa-bell"></i> Lembrar-me</button>
+    </div>
+
+    <footer>
+        <p><i class="far fa-copyright"></i> Canedo Fest Show 2026 – Realização: Prefeitura Municipal & Secretaria de Cultura e Eventos.</p>
+        <p style="margin-top: 0.5rem;">Comemoração dos 37 anos de emancipação da cidade | #Canedo37Anos</p>
+    </footer>
+</div>
+
+<script>
+    // Dados dos shows conforme programação
+    const lineup = [
+        { day: "28 de Maio", artist: "Ícaro & Gilmar", info: "Sucessos sertanejos & energia contagiante", time: "Abertura: Rodeio + Show 22h" },
+        { day: "29 de Maio", artist: "Rio Negro & Solimões", info: "Os ícones da música sertaneja raiz", time: "Palco principal a partir das 21h30" },
+        { day: "30 de Maio", artist: "Matheus & Kauan", info: "O fenômeno do sertanejo universitário", time: "Show especial, grandes hits" },
+        { day: "31 de Maio", artist: "Daniel", info: "Uma noite inesquecível com o romântico do sertanejo", time: "Encerramento triunfal" }
+    ];
+
+    // Mapeamento de ícones por artista (diferencial visual)
+    function getArtistIcon(artist) {
+        if(artist.includes("Ícaro")) return "fas fa-guitar";
+        if(artist.includes("Rio Negro")) return "fas fa-violin";
+        if(artist.includes("Matheus")) return "fas fa-microphone-alt";
+        if(artist.includes("Daniel")) return "fas fa-star";
+        return "fas fa-music";
+    }
+
+    const showsGrid = document.getElementById("showsGrid");
+    if(showsGrid) {
+        lineup.forEach(item => {
+            const card = document.createElement("div");
+            card.className = "show-card";
+            // Data formatada pelo nome do dia e artista em destaque
+            card.innerHTML = `
+                <div class="card-header">📅 ${item.day}</div>
+                <div class="card-body">
+                    <i class="${getArtistIcon(item.artist)}" style="font-size: 2.5rem; color: #c9a03d; margin-bottom: 12px; display: inline-block;"></i>
+                    <div class="artist-name">${item.artist}</div>
+                    <div class="artist-desc">${item.info}</div>
+                    <div class="date-badge"><i class="far fa-clock"></i> ${item.time}</div>
+                </div>
+            `;
+            showsGrid.appendChild(card);
+        });
+    }
+
+    // CONTAGEM REGRESSIVA para 28 de Maio de 2026 (data início do evento)
+    // Considerando 28 de maio de 2026 às 00:00 (mas podemos usar 28/05/2026 19h00 para dar realismo? A festa começa na parte da noite)
+    // Definindo o alvo para 28 de Maio de 2026 às 19h (horário de abertura dos portões)
+    function getTargetDate() {
+        // Ano 2026, mês (0-index: 4 = maio), dia 28, hora 19, minuto 0
+        return new Date(2026, 4, 28, 19, 0, 0);
+    }
+
+    function updateCountdown() {
+        const now = new Date().getTime();
+        const target = getTargetDate().getTime();
+        const distance = target - now;
+
+        if (distance < 0) {
+            // Evento já começou ou passou
+            document.getElementById("days").innerText = "00";
+            document.getElementById("hours").innerText = "00";
+            document.getElementById("minutes").innerText = "00";
+            document.getElementById("seconds").innerText = "00";
+            const countdownDiv = document.querySelector(".countdown-title");
+            if(countdownDiv) countdownDiv.innerHTML = "<i class='fas fa-party-horn'></i> EVENTO EM ANDAMENTO! Aproveite Canedo Fest!";
+            return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (86400000)) / (3600000));
+        const minutes = Math.floor((distance % 3600000) / 60000);
+        const seconds = Math.floor((distance % 60000) / 1000);
+
+        document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+        document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+        document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+        document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+    }
+
+    // Atualizar a cada segundo
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Botão "Lembrar-me" interativo com JavaScript (simula notificação)
+    const alertBtn = document.getElementById("alertBtn");
+    if(alertBtn) {
+        alertBtn.addEventListener("click", () => {
+            // Criar elemento de toast temporário (estilo leve)
+            const toast = document.createElement("div");
+            toast.style.position = "fixed";
+            toast.style.bottom = "30px";
+            toast.style.left = "50%";
+            toast.style.transform = "translateX(-50%)";
+            toast.style.backgroundColor = "#2c1810";
+            toast.style.color = "#FFE5B4";
+            toast.style.padding = "12px 24px";
+            toast.style.borderRadius = "60px";
+            toast.style.fontWeight = "bold";
+            toast.style.zIndex = "9999";
+            toast.style.boxShadow = "0 10px 20px rgba(0,0,0,0.2)";
+            toast.style.fontFamily = "'Inter', sans-serif";
+            toast.style.backdropFilter = "blur(4px)";
+            toast.innerHTML = "<i class='fas fa-check-circle'></i> Lembrete ativado! Anote na agenda: Canedo Fest 28-31/05/2026 ✨";
+            document.body.appendChild(toast);
+            setTimeout(() => {
+                toast.style.opacity = "0";
+                setTimeout(() => toast.remove(), 500);
+            }, 3500);
+        });
+    }
+
+    // Adicionar efeito de destaque nos cards de artista, e também uma pequena micro interação nas info-cards
+    const cards = document.querySelectorAll('.show-card');
+    cards.forEach(card => {
+        card.addEventListener('click', () => {
+            // Simples interação para exibir alerta sutil (sem incômodo, apenas para demonstrar)
+            const artist = card.querySelector('.artist-name')?.innerText || 'Artista';
+            // Cria tooltip leve
+            const miniTip = document.createElement("div");
+            miniTip.innerText = `🎵 ${artist} no Canedo Fest 2026! 🎵`;
+            miniTip.style.position = "fixed";
+            miniTip.style.bottom = "20px";
+            miniTip.style.right = "20px";
+            miniTip.style.background = "#c9a03d";
+            miniTip.style.color = "#2c1810";
+            miniTip.style.padding = "8px 18px";
+            miniTip.style.borderRadius = "30px";
+            miniTip.style.fontWeight = "bold";
+            miniTip.style.fontSize = "0.85rem";
+            miniTip.style.zIndex = "10000";
+            miniTip.style.boxShadow = "0 4px 12px black";
+            miniTip.style.opacity = "0";
+            miniTip.style.transition = "opacity 0.2s";
+            document.body.appendChild(miniTip);
+            setTimeout(() => { miniTip.style.opacity = "1"; }, 10);
+            setTimeout(() => {
+                miniTip.style.opacity = "0";
+                setTimeout(() => miniTip.remove(), 400);
+            }, 1800);
+        });
+    });
+
+    // Prevenir erro caso o container não exista (já existe)
+    console.log("Página Canedo Fest Show 2026 carregada com sucesso! 🎉");
+    // Adicionar ano no rodapé via js dinâmico (opcional)
+    const footerYear = new Date().getFullYear();
+    const footerPara = document.querySelector("footer p:first-child");
+    if(footerPara) {
+        // Apenas garantir que o copyright dinâmico mostre 2026 mas mantém oficial
+        if(!footerPara.innerHTML.includes("2026")) {
+            footerPara.innerHTML = `<i class="far fa-copyright"></i> Canedo Fest Show 2026 – Realização: Prefeitura Municipal & Secretaria de Cultura e Eventos.`;
+        }
+    }
+</script>
+</body>
+</html>
